@@ -1,0 +1,24 @@
+AUTOREDX SECURITY ASSESSMENT REPORT
+==========================================
+Generated: 2026-12-13 21:24:38
+Target: 127.0.0.1
+Risk score: 3/100
+Severity: Low
+
+DISCOVERED SERVICES
+------------------------------------------
+- Port 445/tcp (microsoft-ds) - open
+
+FINDINGS
+------------------------------------------
+- Port 445: SMB service exposed
+
+RECOMMENDATIONS
+------------------------------------------
+- Close or restrict unnecessary exposed ports.
+- Restrict management services with firewall and VPN controls.
+- Apply vendor security updates and remove insecure protocols.
+- Use least-privilege access and strong authentication.
+- Repeat the assessment after remediation.
+
+Use only against systems you are authorized to assess.
